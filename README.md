@@ -1,5 +1,8 @@
 # EnglishResources
 
+## EnglishPod (最實用)
+https://github.com/linyuanzky/englishpod365
+
 ## 聽寫練習
 https://dailydictation.com/exercises
 
@@ -8,16 +11,13 @@ https://dailydictation.com/exercises
 【英语口语】看电影学英语 口语核心词汇 雅思托福口语听力
 https://www.bilibili.com/video/BV1Ce4y1t7rx
 
-走遍美國
-https://www.bilibili.com/video/BV1pe411c7X9
-
 ## 新概念英语
 
 第一册
 https://www.bilibili.com/video/BV1xa411J7jJ
 
 第二册-1
-https://www.bilibili.com/video/BV1cu411r7pw/
+https://www.bilibili.com/video/BV1cu411r7pw
 
 第一册聽力
 https://www.bilibili.com/video/BV1Xq421A7rm
@@ -25,7 +25,7 @@ https://www.bilibili.com/video/BV1Xq421A7rm
 第二册聽力
 https://www.bilibili.com/video/BV15D42157wi
 
-## A1
+## Other
 
 Volka 非官方合集版
 https://www.bilibili.com/video/BV1BsWwz7Eeo
@@ -38,12 +38,5 @@ https://www.bilibili.com/video/BV1bE411k78N
 【小猪佩奇 第1季 全共52集 外挂字幕 适合初学者 无片头片尾】 
 https://www.bilibili.com/video/BV17JgVzVELc
 
-## A2
-
 【【儿童发展英文阅读技巧必看】The Magic Key 牛津树配套动画-神奇之钥 中英字幕版 儿童英语启蒙动画】 
 https://www.bilibili.com/video/BV1VwL8ztE54
-
-## A2～B1
-
-【【完结】分级读物-神奇树屋 Magic Tree House 1-55册】 
-https://www.bilibili.com/video/BV1gm4y1K7nz
