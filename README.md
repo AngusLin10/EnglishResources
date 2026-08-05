@@ -16,16 +16,13 @@ https://www.bilibili.com/video/BV1Ce4y1t7rx
 
 ## 新概念英语
 
-第一册
+第一册講解
 https://www.bilibili.com/video/BV1xa411J7jJ
 
-第二册-1
-https://www.bilibili.com/video/BV1cu411r7pw
-
-第一册聽力
+第一册純聽
 https://www.bilibili.com/video/BV1Xq421A7rm
 
-第二册聽力
+第二册純聽
 https://www.bilibili.com/video/BV15D42157wi
 
 ## Other
