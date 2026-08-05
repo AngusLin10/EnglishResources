@@ -2,6 +2,8 @@
 
 ## EnglishPod (最實用)
 https://github.com/linyuanzky/englishpod365
+### 難度標註
+https://github.com/lmafia/EnglishPod-Reader
 
 ## 聽寫練習
 https://dailydictation.com/exercises
