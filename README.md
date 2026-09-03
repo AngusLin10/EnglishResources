@@ -12,6 +12,9 @@ https://dailydictation.com/exercises
 https://www.playphrase.me/#/clip-search?language=en
 
 ## 最基礎口語
+空英系列
+https://www.bilibili.com/video/BV1GY4y117Bj
+
 【实用日常口语】
 https://www.bilibili.com/video/BV1eBvYBuErB
 
