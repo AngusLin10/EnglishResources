@@ -26,14 +26,11 @@ https://www.bilibili.com/video/BV1rHRuBhEEs
 
 ## 新概念英语
 
-第一册講解
-https://www.bilibili.com/video/BV1xa411J7jJ
+第一册AI
+https://www.bilibili.com/video/BV19CLX6mESD
 
-第一册純聽
-https://www.bilibili.com/video/BV1Xq421A7rm
-
-第二册純聽
-https://www.bilibili.com/video/BV15D42157wi
+第二册AI
+https://www.bilibili.com/video/BV1DQLX6GEqA
 
 ## Other
 
