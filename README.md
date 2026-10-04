@@ -21,6 +21,9 @@ https://www.bilibili.com/video/BV1eBvYBuErB
 【英语口语】看电影学英语 口语核心词汇 雅思托福口语听力
 https://www.bilibili.com/video/BV1Ce4y1t7rx
 
+PET口語100句
+https://www.bilibili.com/video/BV1rHRuBhEEs
+
 ## 新概念英语
 
 第一册講解
