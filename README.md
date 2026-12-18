@@ -5,9 +5,6 @@ https://github.com/linyuanzky/englishpod365
 ### 難度標註
 https://github.com/lmafia/EnglishPod-Reader
 
-## 聽寫練習
-https://dailydictation.com/exercises
-
 ## 美劇詞句發音影片查詢
 https://www.playphrase.me/#/clip-search?language=en
 
